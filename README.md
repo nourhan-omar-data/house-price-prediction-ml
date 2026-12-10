@@ -33,7 +33,8 @@ prices from property characteristics, reaching an R² of 96.55% on the test data
 
 ## What is and is not in this repository
 
-- Included: the notebook, with its saved outputs (metrics, plots and the estimate above).
+- Included: the notebook, with its saved outputs (metrics, plots and the estimate above). It is the
+  only copy of this project in her Drive and it is the run version, so nothing is missing from it.
 - Not included: `house_price_regression.csv`. The notebook reads it from a local Colab path
   (`/content/house_price_regression.csv`), so either put the file next to the notebook and
   change that path, or upload it to Colab before running.
